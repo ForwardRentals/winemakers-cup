@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scott Labs WineMakers Cup 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">WineMakers Cup</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#sponsors">Sponsors</a></li>
+        <li><a href="#tickets" class="btn-nav">Get Tickets</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="snowflakes" aria-hidden="true">
+      <div class="snowflake">&#10052;</div>
+      <div class="snowflake">&#10052;</div>
+      <div class="snowflake">&#10052;</div>
+      <div class="snowflake">&#10052;</div>
+      <div class="snowflake">&#10052;</div>
+      <div class="snowflake">&#10052;</div>
+      <div class="snowflake">&#10052;</div>
+      <div class="snowflake">&#10052;</div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-presented">- Scott Labs -</p>
+      <div class="hero-icon">&#9876; &#9876;</div>
+      <h1 class="hero-title">Wine<em>Makers</em><br>Cup <span class="year">2026</span></h1>
+      <p class="hero-date">February 28, 2026</p>
+      <a href="#tickets" class="btn btn-primary">Get Tickets</a>
+      <p class="hero-location">Apex Mountain Resort &<br>The Penticton Lakeside Hotel</p>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="section-label">About The Event</p>
+          <h2>The Ultimate Ski<br>& Wine Competition</h2>
+          <p>Join us for the <strong>18th Annual Scott Labs WineMakers Cup</strong>, where winemakers and wine lovers collide for a day of thrilling ski and snowboard races followed by an evening of fine wine and celebrations in beautiful British Columbia.</p>
+          <p>We are a non-profit group that brings the wine industry people and suppliers together for one unforgettable day of competition, camaraderie, and world-class wine.</p>
+          <a href="#schedule" class="btn btn-outline">Learn More</a>
+        </div>
+        <div class="about-image">
+          <div class="about-image-card">
+            <div class="wine-illustration">
+              <span class="wine-icon">&#127863;</span>
+              <span class="ski-icon">&#9978;</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section class="schedule" id="schedule">
+    <div class="container">
+      <p class="section-label center">The Day</p>
+      <h2 class="section-title">Event Schedule</h2>
+      <div class="schedule-grid">
+        <div class="schedule-card">
+          <div class="schedule-icon">&#9978;</div>
+          <h3>Ski & Snowboard Races</h3>
+          <p class="schedule-time">9:00 AM - 2:00 PM</p>
+          <p>Hit the slopes at Apex Mountain Resort for friendly competition across all skill levels. Giant slalom and snowboard cross events.</p>
+        </div>
+        <div class="schedule-card">
+          <div class="schedule-icon">&#127863;</div>
+          <h3>Wine Happy Hour</h3>
+          <p class="schedule-time">3:00 PM - 5:00 PM</p>
+          <p>Sample exceptional wines from BC's finest wineries. Mingle with industry leaders and fellow wine enthusiasts at The Penticton Lakeside Hotel.</p>
+        </div>
+        <div class="schedule-card">
+          <div class="schedule-icon">&#127942;</div>
+          <h3>Awards Dinner</h3>
+          <p class="schedule-time">6:00 PM - 8:30 PM</p>
+          <p>Celebrate the champions with a gourmet dinner, wine pairings, and the coveted WineMakers Cup trophy presentation.</p>
+        </div>
+        <div class="schedule-card">
+          <div class="schedule-icon">&#127926;</div>
+          <h3>Apr&egrave;s Disco Party</h3>
+          <p class="schedule-time">9:00 PM - Late</p>
+          <p>Dance the night away at our legendary apr&egrave;s party. The perfect ending to an epic day on the mountain.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tickets Section -->
+  <section class="tickets" id="tickets">
+    <div class="container">
+      <p class="section-label center">Join Us</p>
+      <h2 class="section-title">Get Your Tickets</h2>
+      <div class="tickets-grid">
+        <div class="ticket-card">
+          <div class="ticket-badge">Day Pass</div>
+          <h3>Ski & Race</h3>
+          <p class="ticket-price">$95</p>
+          <ul class="ticket-features">
+            <li>&#10003; Ski & Snowboard Races</li>
+            <li>&#10003; Lift Ticket Included</li>
+            <li>&#10003; Lunch on the Mountain</li>
+            <li>&#10003; Race Bib & Swag Bag</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-full" onclick="openBookingModal('day'); return false;">Book Now</a>
+        </div>
+        <div class="ticket-card featured">
+          <div class="ticket-badge">Most Popular</div>
+          <h3>Full Experience</h3>
+          <p class="ticket-price">$195</p>
+          <ul class="ticket-features">
+            <li>&#10003; Everything in Day Pass</li>
+            <li>&#10003; Wine Happy Hour</li>
+            <li>&#10003; Awards Dinner</li>
+            <li>&#10003; Apr&egrave;s Disco Party</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-full" onclick="openBookingModal('full'); return false;">Book Now</a>
+        </div>
+        <div class="ticket-card">
+          <div class="ticket-badge">Evening Only</div>
+          <h3>Wine & Dine</h3>
+          <p class="ticket-price">$125</p>
+          <ul class="ticket-features">
+            <li>&#10003; Wine Happy Hour</li>
+            <li>&#10003; Awards Dinner</li>
+            <li>&#10003; Apr&egrave;s Disco Party</li>
+            <li>&#10003; Complimentary Wine Glass</li>
+          </ul>
+          <a href="#" class="btn btn-primary btn-full" onclick="openBookingModal('evening'); return false;">Book Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sponsors Section -->
+  <section class="sponsors" id="sponsors">
+    <div class="container">
+      <p class="section-label center">- Event Sponsors -</p>
+      <h3 class="sponsors-tier">Presented By</h3>
+      <div class="sponsors-row primary-sponsors">
+        <div class="sponsor">Cellar-Tek</div>
+        <div class="sponsor">Amcor</div>
+        <div class="sponsor">ATS Healthcare</div>
+      </div>
+      <h3 class="sponsors-tier">Supporting Sponsors</h3>
+      <div class="sponsors-row secondary-sponsors">
+        <div class="sponsor">Scott Laboratories</div>
+        <div class="sponsor">VITIS</div>
+        <div class="sponsor">DIAM</div>
+        <div class="sponsor">Enartis</div>
+      </div>
+      <div class="sponsor-cta">
+        <a href="#" class="btn btn-outline" onclick="openSponsorModal(); return false;">Become a Sponsor</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="newsletter" id="newsletter">
+    <div class="container">
+      <div class="newsletter-card">
+        <h2>Stay in the Loop</h2>
+        <p>Sign up for our newsletter to get the latest news, early bird ticket offers, and event updates delivered to your inbox.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+          <p class="form-note">We respect your privacy. Unsubscribe anytime.</p>
+        </form>
+        <div class="form-success" id="newsletterSuccess" style="display:none;">
+          <p>&#10003; Thanks for subscribing! We'll be in touch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>WineMakers Cup 2026</h3>
+          <p>A non-profit event bringing the wine industry together for competition, camaraderie, and celebration.</p>
+        </div>
+        <div class="footer-details">
+          <h4>Event Details</h4>
+          <p>February 28, 2026</p>
+          <p>Apex Mountain Resort</p>
+          <p>The Penticton Lakeside Hotel</p>
+          <p>British Columbia, Canada</p>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <a href="#about">About</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#tickets">Tickets</a>
+          <a href="#sponsors">Sponsors</a>
+          <a href="#newsletter">Newsletter</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Scott Labs WineMakers Cup. All rights reserved. Non-profit organization.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Booking Modal -->
+  <div class="modal-overlay" id="bookingModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('bookingModal')">&times;</button>
+      <h2>Book Your Tickets</h2>
+      <p class="modal-subtitle" id="bookingType"></p>
+      <form class="modal-form" id="bookingForm">
+        <div class="form-group">
+          <label for="bookName">Full Name</label>
+          <input type="text" id="bookName" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="bookEmail">Email</label>
+          <input type="email" id="bookEmail" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="bookPhone">Phone</label>
+          <input type="tel" id="bookPhone" name="phone">
+        </div>
+        <div class="form-group">
+          <label for="bookQty">Number of Tickets</label>
+          <select id="bookQty" name="quantity">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+            <option value="5">5+</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="bookCompany">Company / Winery</label>
+          <input type="text" id="bookCompany" name="company">
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Reserve Tickets</button>
+      </form>
+      <div class="form-success" id="bookingSuccess" style="display:none;">
+        <p>&#10003; Reservation received! Check your email for confirmation details.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sponsor Modal -->
+  <div class="modal-overlay" id="sponsorModal">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('sponsorModal')">&times;</button>
+      <h2>Become a Sponsor</h2>
+      <p>Interested in sponsoring the WineMakers Cup? Fill out the form below and we'll be in touch.</p>
+      <form class="modal-form" id="sponsorForm">
+        <div class="form-group">
+          <label for="sponsorName">Contact Name</label>
+          <input type="text" id="sponsorName" name="name" required>
+        </div>
+        <div class="form-group">
+          <label for="sponsorEmail">Email</label>
+          <input type="email" id="sponsorEmail" name="email" required>
+        </div>
+        <div class="form-group">
+          <label for="sponsorCompany">Company</label>
+          <input type="text" id="sponsorCompany" name="company" required>
+        </div>
+        <div class="form-group">
+          <label for="sponsorMessage">Message</label>
+          <textarea id="sponsorMessage" name="message" rows="3" placeholder="Tell us about your sponsorship interest..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Submit Inquiry</button>
+      </form>
+      <div class="form-success" id="sponsorSuccess" style="display:none;">
+        <p>&#10003; Thank you! We'll reach out shortly with sponsorship details.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
